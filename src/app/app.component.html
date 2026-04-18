@@ -1,0 +1,13 @@
+<h1>Holaaaaaaaaaaaa</h1>
+<br>
+<input type="text" name="nombre" [(ngModel)]="person.name">
+{{person.name}}
+<br>
+<progress [max]="maxValueBar" [value]="valueBar"></progress>
+<br>
+<button (click)="addValueToBar()">Add progress</button>
+<hr>
+<button  (click)="toggleButton()" >Disable switch button</button>
+<button [disabled]="btnDisabled" (click)="switchImage()">Switch image</button>
+<br>
+<img [src]="image" alt="image">
